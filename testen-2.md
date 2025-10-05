@@ -1,3 +1,93 @@
+
+
+
+---
+
+## Use Case
+
+* Supports **100+ livestreams** and **300+ days replay**.
+* Users can **upload long recordings** (e.g., 4h); system extracts motion & AI bird detections.
+* Everything is searchable, filterable, and organizable into playlists.
+
+---
+
+## Core Features
+
+### Video & Playback
+
+* Live view, replay, **timeline scrubbing**, **gap detection**.
+* **Multi-grid view** (12+ streams simultaneously), **multi-angle sync**, **expandable windows**.
+* **Event markers** on timeline: motion, sound, AI species, **IN/OUT-of-cage**.
+* **History playlists** with per-video metadata + geolocation.
+* **Date filter in History mode**: user selects **From Date** and **To Date** to define replay window.
+* Export/share clips; playback speed controls (0.25–4×).
+
+### Detection & AI
+
+* Motion, sound, anomaly detection.
+* **AI bird species recognition** with manual approve/reject workflow.
+* **IN/OUT-of-cage detection**: AI logs transitions (IN→OUT, OUT→IN) with confidence; user can manually override.
+* Timeline flags + notifications for IN/OUT transitions.
+* Tagging & notes (species, behaviors, context).
+
+### Metadata & Storage
+
+* Visible: uploader, camera ID, date/time, geo, species, cage state.
+* Keep 300+ days replay; cloud + local storage.
+* Export video + metadata for research.
+
+### User Interaction
+
+* **Advanced filters**: species, time range (**From/To date**), camera, geo, anomaly, cage state.
+* Free-text search across tags & metadata.
+* Bookmarks/favorites, custom notifications (e.g., alert when “OUT-of-cage on Camera 7”).
+* Collaborative tagging & annotation; role-based access (admin, researcher, watcher, contributor).
+
+### Analytics & Visualization
+
+* Heatmaps of activity; graphs for seasonal patterns.
+* Species distribution maps by camera.
+* **IN/OUT analytics**: dwell time inside vs. outside, transition counts, time-of-day analysis.
+* AI dashboard: top species, anomalies, migration hints.
+
+### System
+
+* Multi-device (web, mobile, smart display).
+* Scalable for 100+ streams; secure login; offline fallback.
+* API for research integrations.
+
+---
+
+## Key User Journeys
+
+1. **Watcher**: Browse homepage → filter by species and **From/To date** → enlarge stream → save clip.
+2. **Researcher**: Search dataset → compare multi-angles → validate species and IN/OUT transitions → export.
+3. **Contributor**: Upload 4h video → system extracts birds + IN/OUT → add tags → publish playlist.
+4. **Admin**: Manage roles → approve detections & overrides → curate collections.
+5. **Grid switching**: User watching multiple streams in a grid can **switch to another saved set** instantly.
+6. **Instant replay**: While watching live, user can **review the last 2 minutes in PiP** without losing live focus.
+
+---
+
+## UI / IA
+
+* **Homepage**: grid of streams, stream set tabs, filters (species, time, **From/To date**, geo, cage state).
+* **Player page**: live player, **Instant Replay (2m)** button, timeline with events (species, IN/OUT), metadata panel.
+* **History mode**: filter bar includes **From Date** and **To Date** selectors.
+* **Sets**: create/manage stream sets, preload thumbnails for fast switching.
+* **Review queue**: pending AI detections & IN/OUT transitions for approval.
+
+---
+
+## Deliverable
+
+Generate a **website prototype** implementing all features and flows above, including the **date filter with From/To selectors in History mode**.
+
+---
+
+
+
+
 Great focus — the **date picker / time selector** is one of the most important UI elements for your history & replay mode, because it directly affects how quickly a user can jump to useful moments.
 
 Here’s a structured overview of the **UI options for date/time selection**, with pros, cons, and best use cases for your bird-watching platform:
