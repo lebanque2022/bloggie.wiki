@@ -1,3 +1,5 @@
+https://testingbirds.lovable.app/history-v2
+
 <html><head></head><body><p>Awesome—here’s a <strong>trackable feature checklist</strong> you can copy into Notion/Confluence/GitHub.<br>
 Use the <strong>IDs</strong> to reference tickets; each row has checkboxes for <strong>UX</strong>, <strong>FE</strong> (frontend), <strong>BE</strong> (backend), <strong>DS/ML</strong>, and an overall <strong>Status</strong>.</p>
 <hr>
