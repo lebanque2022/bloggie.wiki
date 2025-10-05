@@ -1,7 +1,6 @@
 
 ---
 
-# 🐦 Bird Watching Platform — History / Archive Module
 
 *(Feature, Function & User Journey Overview for UX & DevOps Teams)*
 
