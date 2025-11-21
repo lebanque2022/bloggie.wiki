@@ -561,11 +561,240 @@ And they proceed without hesitation
 
 ---
 
-# Wil je dat ik ook:
+<html><head></head><body><p>Perfect — hier zijn <strong>alle drie de punten</strong> waar je om vroeg:</p>
+<h1>✔️ 1) Analyse van jouw SAFe/PI-context + concrete verbeteringen</h1>
+<h1>✔️ 2) Een “leaner &amp; modernere” PI Planning structuur die empowered teams ondersteunt (Marty Cagan–style)</h1>
+<h1>✔️ 3) Een side-by-side vergelijking SAFe PI Planning vs. Cagan discovery-delivery</h1>
+<p>Ik presenteer ze compact, concreet en toepasbaar.</p>
+<hr>
+<h1>🔎 <strong>1) Analyse van een typische SAFe/PI-context + verbeteringen</strong></h1>
+<p>Veel organisaties ervaren dezelfde pijnpunten met PI Planning. Ik benoem ze én geef direct verbeteringen.</p>
+<hr>
+<h2><strong>Pijnpunt 1 — PI Planning voelt als een grote waterval-voorspellingsdag</strong></h2>
+<p>Teams moeten op dag 1 al sprints kleuren, afhankelijkheden intekenen, commitments doen.</p>
+<p>🔧 <strong>Verbetering:</strong></p>
+<ul>
+<li>
+<p>Plan alleen <em>capaciteit en richting</em>, niet uitvoer.</p>
+</li>
+<li>
+<p>Commit op <em>Outcome Objectives</em>, niet op Features.</p>
+</li>
+<li>
+<p>Houd alle sprintplanning buiten PI Planning.</p>
+</li>
+</ul>
+<hr>
+<h2><strong>Pijnpunt 2 — Backlogs zijn te groot, te vaag of te solution-driven</strong></h2>
+<p>Teams weten vaak niet <em>waarom</em> iets belangrijk is en krijgen solution-features voorgeschoteld.</p>
+<p>🔧 <strong>Verbetering:</strong></p>
+<ul>
+<li>
+<p>Werk met <strong>leaner, kleinere, probleem-gebaseerde features</strong>.</p>
+</li>
+<li>
+<p>Voeg “Customer Problem”, “Evidence” en “Desired Outcome” toe aan elke feature.</p>
+</li>
+<li>
+<p>Features met te onduidelijke problems: NIET plannen.</p>
+</li>
+</ul>
+<hr>
+<h2><strong>Pijnpunt 3 — PI Planning verstikt discovery</strong></h2>
+<p>Veel organisaties bevriezen de PI: “We hebben het al gepland”.</p>
+<p>🔧 <strong>Verbetering:</strong></p>
+<ul>
+<li>
+<p>Start elke PI met 2 weken <strong>dual-track discovery</strong> voor belangrijke features.</p>
+</li>
+<li>
+<p>Reserveer 10–20% capacity voor discovery <em>continu</em> binnen de PI.</p>
+</li>
+<li>
+<p>Outcome = leidend, niet features.</p>
+</li>
+</ul>
+<hr>
+<h2><strong>Pijnpunt 4 — Afhankelijkheden leiden tot veel coördinatie en verlies van snelheid</strong></h2>
+<p>SAFe worstelt hier altijd mee.</p>
+<p>🔧 <strong>Verbetering:</strong></p>
+<ul>
+<li>
+<p>Feature slicing zodat teams onafhankelijker werken.</p>
+</li>
+<li>
+<p>Beperk aantal teams per value stream.</p>
+</li>
+<li>
+<p>Shift naar team-owned components.</p>
+</li>
+<li>
+<p>ART-lijntjes minimaliseren.</p>
+</li>
+</ul>
+<hr>
+<h2><strong>Pijnpunt 5 — PI Objectives lijken checklists van features</strong></h2>
+<p>Teams schrijven: “Deliver story X, Y, Z”.</p>
+<p>🔧 <strong>Verbetering:</strong></p>
+<ul>
+<li>
+<p>Formuleer PI Objectives als <em>measurable outcomes</em>.<br>
+Voorbeeld:<br>
+❌ “Implement checkout filter.”<br>
+✔️ “Users can find a product 20% faster.”</p>
+</li>
+</ul>
+<hr>
+<h1>🚀 <strong>Resultaat van bovenstaande verbeteringen</strong></h1>
+<ul>
+<li>
+<p>PI Planning &gt; alignment moment</p>
+</li>
+<li>
+<p>Teams &gt; empowered</p>
+</li>
+<li>
+<p>Plannen &gt; rolling wave</p>
+</li>
+<li>
+<p>SAFe blijft, maar voelt niet meer als waterval</p>
+</li>
+</ul>
+<hr>
+<h1>🧭 <strong>2) Lean &amp; Modern PI Planning (Cagan-style)</strong></h1>
+<p>Hier is een praktische, lichtere versie van PI Planning die perfect past in SAFe, maar werkt zoals Marty Cagan het zou willen.</p>
+<hr>
+<h2><strong>🔹 Fase 0: Pre-PI Discovery (2–6 weken)</strong></h2>
+<p>Tijdens de vorige PI:</p>
+<ul>
+<li>
+<p>Product werkt aan probleemvalidatie</p>
+</li>
+<li>
+<p>UX doet prototypes / experimenten</p>
+</li>
+<li>
+<p>Tech onderzoekt haalbaarheid</p>
+</li>
+<li>
+<p>Feature hypotheses worden aangescherpt</p>
+</li>
+<li>
+<p>Outcome-metrics worden bepaald</p>
+</li>
+</ul>
+<p>Resultaat: features zijn <em>probleem-gebaseerd</em>, niet solution-driven.</p>
+<hr>
+<h2><strong>🔹 Dag 1 ochtend — Business &amp; Product Alignment (max 2 uur)</strong></h2>
+<ul>
+<li>
+<p>ART Vision</p>
+</li>
+<li>
+<p>Roadmap</p>
+</li>
+<li>
+<p>Top 5 customer problems</p>
+</li>
+<li>
+<p>Data / evidence</p>
+</li>
+<li>
+<p>Belangrijkste outcomes</p>
+</li>
+<li>
+<p>Risks &amp; constraints</p>
+</li>
+</ul>
+<p>Geen oplossing wordt nog genoemd.</p>
+<hr>
+<h2><strong>🔹 Dag 1 middag — Feature Breakout (lightweight)</strong></h2>
+<p>Teams doen dit:</p>
+<ul>
+<li>
+<p>Probleemspecificatie bespreken</p>
+</li>
+<li>
+<p>Belangrijkste risico’s benoemen</p>
+</li>
+<li>
+<p>Discovery-impact inschatten</p>
+</li>
+<li>
+<p>Capaciteit bepalen</p>
+</li>
+<li>
+<p>Mogelijke oplossingsrichtingen schetsen (geen commitments)</p>
+</li>
+</ul>
+<hr>
+<h2><strong>🔹 Dag 2 — Synchronisatie &amp; PI Objectives</strong></h2>
+<p>Teams presenteren:</p>
+<ul>
+<li>
+<p>De klantproblemen die ze oppakken</p>
+</li>
+<li>
+<p>De desired outcomes</p>
+</li>
+<li>
+<p>De belangrijkste assumptions / risico’s</p>
+</li>
+<li>
+<p>Wat ze <em>willen leren</em> in de PI</p>
+</li>
+<li>
+<p>Welke afhankelijkheden écht bestaan</p>
+</li>
+</ul>
+<p>RTE en stakeholders reviewen.</p>
+<p>Teams formuleren nu:</p>
+<h3>✔️ <strong>Outcome-based PI Objectives</strong></h3>
+<p>Geen features. Geen output. Alleen resultaten.</p>
+<hr>
+<h2><strong>🔹 Na PI Planning: Rolling-wave planning</strong></h2>
+<p>Elke 1–2 weken:</p>
+<ul>
+<li>
+<p>Discovery refinement</p>
+</li>
+<li>
+<p>Prioriteit bijstellen</p>
+</li>
+<li>
+<p>Results &amp; learning verwerken</p>
+</li>
+<li>
+<p>Features slicing</p>
+</li>
+<li>
+<p>Sprint-planning op teamniveau</p>
+</li>
+</ul>
+<p>SAFe blijft intact, maar werkt modern en lean.</p>
+<hr>
+<h1>🔁 <strong>3) Side-by-side vergelijking: SAFe PI Planning vs. Cagan Discovery-Delivery</strong></h1>
 
-* een **Story Template** maak die je als *Issue Template* in JIRA kunt importeren (JSON)?
-* dezelfde structuur omzet naar een **JIRA Epic Template**?
-* voorbeeldstories mét dit format invul?
+Aspect | Klassieke SAFe | Marty Cagan (modern) | Combineerbaar?
+-- | -- | -- | --
+Doel | Plannen van features voor 10-12 weken | Customer problem solving | ✔ Ja → gebruik PI Planning voor alignment, niet detailplanning
+Focus | Output & commitments | Outcomes & learning | ✔ Outcomes in PI Objectives
+Planningsmoment | 2 dagen PI Planning | Continu discovery & planning | ✔ Rolling wave planning
+Feature definitie | Vaak solution-driven | Probleem-gedreven | ✔ Gebruik problem statements
+Discovery | Vaak vooraf of niet ingebakken | Continu, dual-track | ✔ 10–20% capacity reserveren
+Teamrol | Afhankelijk van stakeholders | Empowered teams | ✔ Laat teams zelf oplossingen bepalen
+Backlog items | Solution features, epics | Problem statements, hypotheses | ✔ Schrijf features als problemen
+Feedback loops | Per PI, per sprint | Direct, doorlopend | ✔ Voer sneller testen in
+Ritmes | PI, Iteration, ART sync | Continuous discovery | ✔ Beide parallel mogelijk
 
-Laat maar weten!
 
+<hr>
+<h1>🎯 <strong>Samenvatting</strong></h1>
+<p>PI Planning is geen bottleneck <em>mits</em> je het gebruikt als:<br>
+👉 Alignment-event<br>
+👉 Niet als voorspel-event<br>
+👉 Met continue discovery<br>
+👉 Met problem-first features<br>
+👉 Met outcome-based PI Objectives</p>
+<p>En dan sluit SAFe prima aan op Marty Cagan’s “empowered teams”.</p>
+<hr>
