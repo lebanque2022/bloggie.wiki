@@ -1210,5 +1210,180 @@ Je kunt dit gebruiken als:
 
 ---
 
+Het bepalen van **job size** (of **job size estimate**) voor een feature of epic is lastig omdat het *niet* bedoeld is als een exacte schatting, maar als een **relatieve maat voor inspanning + onzekerheid + risico**.
+SAFe (en Marty Cagan ook) benadrukken allebei: *je hoeft niet te weten hoe lang het duurt — je moet weten hoe groot het ongeveer is*.
+
+Hier is een aanpak die werkt in **elke ART**, lean, snel en zonder dat je in oplossingen schiet.
+
+---
+
+# 🎯 **1. Begrijp eerst: job size is niet hetzelfde als story points**
+
+Job size voor features/epics is:
+
+* Geen precieze schatting
+* Geen som van stories
+* Niet lineair
+* Niet gegrond in detailniveau
+* Absoluut **niet** bedoeld als planningstool
+
+Job size = **grootte, complexiteit, en onzekerheid gecombineerd** in een *relatieve* score.
+
+---
+
+# 🧩 **2. Job size = 3 factoren**
+
+Gebruik dit eenvoudige model:
+
+## **A) Complexity (technisch + functioneel)**
+
+* Hoeveel systemen raken we?
+* Hoeveel afhankelijkheden?
+* Niet alleen bouwen, maar testen, integreren, deployen.
+
+## **B) Uncertainty / Ambiguity**
+
+* Hoeveel weten we *niet*?
+* Hoeveel discovery is nodig?
+* Hoeveel aannames moeten nog worden gevalideerd?
+
+## **C) Effort / Work Volume**
+
+* Hoeveel werk lijkt er ongeveer te zitten?
+* Hoeveel mensen en specialismes nodig?
+* Hoeveel stappen / componenten?
+
+👉 Job size is dus:
+**Complexity × Uncertainty × Effort**
+
+---
+
+# 🎛️ **3. De beste manier: gebruik een vaste schaal**
+
+De meeste ART’s werken goed met:
+
+### **XS – S – M – L – XL**
+
+of
+
+### **1 – 2 – 3 – 5 – 8 (Fibonacci)**
+
+Het gaat om **consistentie**, niet nauwkeurigheid.
+
+---
+
+# 🔍 **4. Hoe bepaal je die schaal? (Praktisch)**
+
+Gebruik een **relative sizing workshop** (10–20 min per PI):
+
+1. Print alle features / epics (virtueel = ok)
+2. Leg ze willekeurig neer
+3. Kies 1 referentie-feature die iedereen kent
+4. Schaal de rest door te vragen:
+
+### **“Is deze groter of kleiner dan onze referentie? En hoeveel?”**
+
+Teams stemmen met:
+👍 kleiner
+✋ gelijk
+👎 groter
+
+Pas de positie aan. Herhaal.
+
+Je bent klaar zodra:
+
+* niemand sterk bezwaar heeft
+* je job sizes per categorie kunt markeren
+
+Dit is **extreem snel**, **team-driven** en **nauw genoeg**.
+
+---
+
+# 🛑 **5. Wat NIET doen (maar bijna iedereen fout doet)**
+
+### ❌ Features opsplitsen in stories → story points optellen
+
+→ Dit werkt niet: je maakt solution-sizing van iets dat nog discovery nodig heeft.
+
+### ❌ Tijdschattingen (“2 weken werk”)
+
+→ Je weet dit simpelweg niet; te veel onbekenden.
+
+### ❌ Architect schat → team implementeert
+
+→ Job size moet altijd een *teamgeschatte waarde* zijn.
+
+### ❌ Feature-level commits doen op basis van job size
+
+→ Job size zegt niets over deadlines, alleen over relatieve omvang.
+
+---
+
+# 🎯 **6. Hoe vaak update je job size?**
+
+**Zodra discovery nieuwe info geeft.**
+Job size is niet statisch.
+
+Veel ART’s doen:
+
+* Job size bij creation
+* Job size bij feature refinement
+* Final job size bij PI Planning
+
+---
+
+# 🧪 **7. Een eenvoudige job size scoring sheet**
+
+Gebruik deze 3 vragen:
+
+## **Complexiteit — 1 tot 3 punten**
+
+* 1 = 1 systeem / 1 team
+* 2 = meerdere systemen of integraties
+* 3 = cross-ART of high complexity
+
+## **Onzekerheid — 1 tot 3 punten**
+
+* 1 = duidelijk, bekend domein
+* 2 = gedeeltelijk discovery
+* 3 = onbekend, aannames, risico’s
+
+## **Effort — 1 tot 3 punten**
+
+* 1 = klein volume werk
+* 2 = gemiddeld volume
+* 3 = groot volume
+
+Totaalscore:
+
+* **3–4 = S**
+* **5–6 = M**
+* **7–9 = L / XL**
+
+Dit werkt verrassend goed in de praktijk.
+
+---
+
+# 💡 **Extra tip (Marty Cagan-style): slice op probleem, niet op oplossing**
+
+Als job size te groot wordt → je hebt waarschijnlijk een **solution-based** feature.
+Dan moet je slicen op:
+
+* subset van gebruikers
+* subset van workflows
+* subset van use cases
+* subset van varianten of segmenten
+* eerste learning-opportunity
+
+**Discovery-first slicing** maakt features kleiner én duidelijker.
+
+---
+
+# 👋 Wil je dat ik:
+
+* een **Confluence Job Size Template** maak?
+* een **JIRA Field + Automation** ontwerp voor job size scoring?
+* job size voorbeelden uitwerken op basis van jouw eigen features?
+
 
 
