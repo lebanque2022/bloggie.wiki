@@ -279,4 +279,177 @@ Slecht (output) | Goed (outcome)
 <hr>
 
 
+Hier is een **kant-en-klare user story template**, volledig gebaseerd op de principes van Marty Cagan (*Inspired*, empowered teams, problem-first, outcome-driven).
+Je kunt dit 1-op-1 als standaard gebruiken voor je team.
+
+---
+
+# ✅ **User Story Template (Inspired-by-Marty-Cagan)**
+
+---
+
+## **1. User Story (Problem-Focused)**
+
+**As a** … (type gebruiker / persona)
+**I need** … (behoefte / probleem)
+**So that** … (waarde / uitkomst)
+
+---
+
+## **2. Problem Statement (Echte klantbehoefte)**
+
+**What problem are we solving, and for whom?**
+
+> Users struggle with ______, resulting in ______.
+> This prevents them from ______.
+
+**Evidence / Signals:**
+
+* Data / analytics:
+* Support tickets:
+* User interview insights:
+* Observed behavior:
+
+*(Het moet voelbaar worden waarom dit probleem belangrijk is.)*
+
+---
+
+## **3. Desired Outcome (Meetbaar, geen output)**
+
+**We know this is successful when:**
+
+* KPI / metric 1 verandert van X → Y
+* KPI / metric 2 verbetert met X%
+* Leading indicator (optioneel): ______
+
+*(Focus op gedrag van gebruikers, niet op features.)*
+
+---
+
+## **4. Constraints (alleen de noodzakelijke)**
+
+**Must-have non-negotiables:**
+
+* Compliance / legal
+* Security
+* Performance
+* Technical constraints (indien echt nodig)
+
+❌ *Geen oplossingen zoals “moet een dropdown zijn” of “gebruik kleuren groen/geel”.*
+
+---
+
+## **5. Open Exploration Space (ruimte voor meerdere oplossingen)**
+
+**The team can explore solutions such as:**
+(*Dit is optioneel, maar helpt om richting te geven zonder restrictie.*)
+
+* Hypothese of oplossingsrichting 1
+* Hypothese 2
+* Hypothese 3
+
+**But the solution is not fixed — discovery determines the best approach.**
+
+---
+
+## **6. Risks / Assumptions**
+
+* We assume that users…
+* Largest unknown is…
+* Risk if we ship wrong solution:…
+
+---
+
+## **7. Discovery Tasks (voor empowered teams)**
+
+*(Geen implementatietaken, alleen discovery)*
+
+* Prototype maken
+* User interview of test
+* Data-analyse
+* Technische verkenning / feasibility check
+* Experiment in A/B test
+
+---
+
+# 🎯 **Complete voorbeeld ingevuld**
+
+---
+
+## **1. User Story**
+
+As a customer
+I need to clearly understand the differences between the available delivery options
+So that I can make the best choice without confusion or hesitation.
+
+---
+
+## **2. Problem Statement**
+
+Users struggle to understand what the various delivery options actually mean, causing confusion and drop-off.
+This prevents them from completing their purchase.
+
+**Evidence:**
+
+* 18% checkout abandonment on shipping step
+* 50+ recent support tickets: “Welke optie moet ik kiezen?”
+* User test: 4/6 deelnemers snapt het verschil niet
+
+---
+
+## **3. Desired Outcome**
+
+We know this is successful when:
+
+* Checkout drop-off daalt 12% → <9%
+* Supporttickets over levertijden dalen met 30%
+* Minimaal 70% van gebruikers kan in tests binnen 5 seconden de juiste keuze toelichten
+
+---
+
+## **4. Constraints**
+
+* Moet alle verplichte carrierinformatie bevatten
+* Moet mobiel goed leesbaar zijn
+
+---
+
+## **5. Open Exploration Space**
+
+The team may explore solutions such as:
+
+* Visual comparison
+* Highlighting fastest or cheapest option
+* Explanation-on-hover / tap
+* Simplified naming
+  But the final solution will be determined via discovery.
+
+---
+
+## **6. Risks / Assumptions**
+
+* Assumption: meeste frustratie komt door terminologie
+* Risk: carrierinformatie is complex en moeilijk te versimpelen
+
+---
+
+## **7. Discovery Tasks**
+
+* Prototype 2–3 varianten
+* Usability test met 5 gebruikers
+* Analyse van supporttickets categoriseren
+* Feasibility check met carrier API
+
+---
+
+# Wil je dat ik dit template omzet naar:
+
+✅ een printbare PDF
+✅ een Confluence-template
+✅ een Notion-template
+✅ een JIRA-story format (met exact de velden)
+?
+
+
+
 
