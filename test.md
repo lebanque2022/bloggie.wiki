@@ -452,4 +452,120 @@ The team may explore solutions such as:
 
 
 
+Hier is een **klaar-voor-gebruik JIRA user story format**, volledig afgestemd op Marty Cagan’s principes én JIRA-conventies.
+Je kunt dit direct als template in JIRA zetten (bijv. als Story Template, Issue Template of in Description Default).
+
+---
+
+# 🟦 **JIRA User Story Template (Inspired-by-Marty-Cagan)**
+
+**📌 *Story Summary (Titel)*
+<korte beschrijving van het klantprobleem, niet de oplossing>**
+
+---
+
+## **🧍‍♂️ User Story**
+
+**As a** …
+**I need** …
+**So that** …
+
+---
+
+## **❗ Problem Statement (Customer Problem)**
+
+**What problem are we solving, and for whom?**
+
+> Users struggle with ______, resulting in ______.
+> This impacts ______.
+
+**Evidence / Signals:**
+
+* Analytics:
+* Support tickets:
+* User interviews:
+* Observed behavior:
+
+---
+
+## **🎯 Desired Outcome (Success Criteria / Acceptance Outcomes)**
+
+**We know this is successful when:**
+
+* Metric 1: X → Y
+* Metric 2: +/– X%
+* Leading indicator (opt): ______
+
+*(Vermijd output zoals “UI aanpassen”, focus op gedrag van de gebruiker.)*
+
+---
+
+## **🚫 Constraints (Non-negotiables)**
+
+* Compliance:
+* Performance:
+* Security:
+* Tech limitations (alleen als écht nodig):
+
+❌ *Geen oplossingstermen zoals dropdown, modaal, tabel, kleurcodes.*
+
+---
+
+## **🧪 Discovery (voor het team – geen implementatie)**
+
+* Hypotheses to explore:
+* Prototype(s):
+* User tests:
+* Data analyse:
+* Technical feasibility check:
+
+---
+
+## **⚠️ Risks & Assumptions**
+
+* Assumptions:
+* Risks if we choose wrong solution:
+
+---
+
+## **📋 Acceptance Criteria (Outcome-Based, niet UI-based)**
+
+**Given / When / Then (Gherkin)**
+Gebruik alleen gedrag en resultaten, geen visuele of technische oplossingen:
+
+```
+Given <user met behoefte>
+When <actie / situatie optreedt>
+Then <gewenst gedrag/resultaat>
+And <meetbaar effect>
+```
+
+Voorbeeld:
+
+```
+Given a customer at the delivery step
+When they view the available delivery options
+Then they can explain the difference between the options within 5 seconds
+And they proceed without hesitation
+```
+
+---
+
+## **📦 (Optioneel) Suggested Exploration Paths**
+
+*(niet verplicht, alleen richtinggevend – géén oplossingen)*
+
+* Could explore…
+* Could validate…
+* Could test…
+
+---
+
+# Wil je dat ik ook:
+
+* een **Story Template** maak die je als *Issue Template* in JIRA kunt importeren (JSON)?
+* dezelfde structuur omzet naar een **JIRA Epic Template**?
+* voorbeeldstories mét dit format invul?
+
+Laat maar weten!
 
