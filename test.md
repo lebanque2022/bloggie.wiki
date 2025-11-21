@@ -939,3 +939,138 @@ Hij is kort, concreet en ontworpen om bottlenecks te voorkomen.
 * **PowerPoint slide / slide deck**
 
 Laat maar weten — ik maak ‘m meteen voor je klaar.
+
+Hier is de **JIRA-geschikte checklist** in exact het formaat dat JIRA ondersteunt (met `- [ ]` checkboxes).
+Je kunt dit **direct kopiëren** in het *Description*-veld van een Issue Template, Story, Feature, PI Prep Ticket, of Confluence.
+
+---
+
+# 🟦 **📋 PI PLANNING CHECKLIST (PO – JIRA FORMAT)**
+
+---
+
+## **1. VOOR PI PLANNING — PREPARATION**
+
+### **Customer Problem**
+
+* [ ] Feature beschrijft een **klantprobleem**, geen oplossing
+* [ ] Probleem is onderbouwd met data / bewijs
+* [ ] Probleem is specifiek en helder geformuleerd
+
+### **Evidence**
+
+* [ ] Analytics gebruikt
+* [ ] Supporttickets bekeken
+* [ ] User feedback / interviews verwerkt
+* [ ] Grootste risico’s en aannames benoemd
+
+### **Feature Readiness**
+
+* [ ] Feature is klein genoeg voor één PI
+* [ ] Feature bevat: **Problem – Outcome – Evidence – Constraints**
+* [ ] Hypotheses zijn geformuleerd
+* [ ] Afhankelijkheden zijn minimaal en duidelijk
+
+### **Desired Outcomes**
+
+* [ ] Outcome-metrics (X → Y) gedefinieerd
+* [ ] Outcome = gedrag van gebruiker, niet output
+* [ ] Criteria meetbaar en realistisch
+
+---
+
+## **2. TIJDENS PI PLANNING — DAG 1**
+
+### **Business & Product Context**
+
+* [ ] Klantproblemen helder gepresenteerd
+* [ ] Prioriteiten van business duidelijk
+* [ ] Geen oplossingstaal in de briefing
+
+### **Breakout met het Team**
+
+* [ ] Team begrijpt het klantprobleem
+* [ ] Team bedenkt mogelijke oplossingsrichtingen
+* [ ] Geen detailplanning / geen sprintplanning
+* [ ] Capaciteit bepaald
+* [ ] Afhankelijkheden besproken, maar niet leidend
+* [ ] Risico’s, vragen en aannames verzameld
+
+### **Draft PI Objectives**
+
+* [ ] Objectives zijn *outcome-based*
+* [ ] Geen features of stories in objectives
+* [ ] Duidelijk en begrijpelijk voor stakeholders
+
+---
+
+## **3. TIJDENS PI PLANNING — DAG 2**
+
+### **Team Presentations**
+
+* [ ] Problem statement
+* [ ] Waarom dit probleem prioriteit heeft
+* [ ] Desired outcomes
+* [ ] Belangrijkste risico’s / aannames
+* [ ] Afhankelijkheden besproken
+
+### **Alignment & Commitment**
+
+* [ ] Business stemt in met de gekozen problemen
+* [ ] Doelen passen binnen de ART-prioriteiten
+* [ ] Geen politieke “must-haves” toegevoegd
+
+### **Final PI Objectives**
+
+* [ ] Outcome-based
+* [ ] Geprioriteerd (committed + stretch)
+* [ ] Zonder solution/output taal
+* [ ] Duidelijk voor niet-technische stakeholders
+
+---
+
+## **4. NA PI PLANNING — EXECUTION**
+
+### **Rolling-Wave Planning**
+
+* [ ] Wekelijkse refinement
+* [ ] Continuous discovery ruimte (10–20%)
+* [ ] Features worden ge-sliced zodra nieuwe info binnenkomt
+* [ ] Objectives aanpassen bij nieuwe inzichten (allowed!)
+
+### **Outcome Focus**
+
+* [ ] Team meet voortgang op outcomes
+* [ ] Experiments toegestaan binnen de PI
+* [ ] Feedback wordt continu verwerkt
+
+### **Inspect & Adapt**
+
+* [ ] Wat hebben we geleerd?
+* [ ] Impact gemeten?
+* [ ] Verkeerde aannames gedocumenteerd?
+* [ ] Verbeterpunten voor volgende PI
+
+---
+
+## **5. ANTI-PATTERN CHECK (BELANGRIJK!)**
+
+* [ ] ❌ Features bevatten UI-oplossingen (dropdown, modaal, etc.)
+* [ ] ❌ PI Objectives = lijst met features/stories
+* [ ] ❌ Planning wordt gezien als “bevroren”
+* [ ] ❌ Stakeholders bepalen *hoe* teams moeten bouwen
+* [ ] ❌ Geen discovery binnen de PI
+* [ ] ❌ Afhankelijkheden bepalen de planning i.p.v. waarde
+* [ ] ❌ Teams krijgen taken i.p.v. problemen
+
+---
+
+# 👋 Wil je dat ik deze checklist omzet naar:
+
+* **JIRA Issue Template JSON (importeerbaar in JIRA Cloud)**
+* **JIRA Smart Values / custom fields**
+* **Een Confluence-template**
+* **Een korte of uitgebreide variant?**
+
+Zeg het maar — ik kan het direct genereren.
+
