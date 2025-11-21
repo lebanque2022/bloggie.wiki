@@ -1065,12 +1065,150 @@ Je kunt dit **direct kopiëren** in het *Description*-veld van een Issue Templat
 
 ---
 
-# 👋 Wil je dat ik deze checklist omzet naar:
+Hier is een **Confluence-klare template** die je 1-op-1 kunt kopiëren in Confluence.
+Hij gebruikt standaard Confluence-opmaak, headings, tables, en checkboxes die Confluence herkent (`[]` → echte checkboxes).
 
-* **JIRA Issue Template JSON (importeerbaar in JIRA Cloud)**
-* **JIRA Smart Values / custom fields**
-* **Een Confluence-template**
-* **Een korte of uitgebreide variant?**
+Je kunt dit gebruiken als:
 
-Zeg het maar — ik kan het direct genereren.
+* PI Planning Preparation Template
+* PO Checklist
+* Standaard Feature Template
+* ART- of Team-level checklist
+
+---
+
+# 🟦 **📘 PI PLANNING CHECKLIST TEMPLATE (CONFLUENCE)**
+
+*(Copy + Paste dit rechtstreeks in Confluence)*
+
+---
+
+# **PI Planning Checklist (PO – Lean & Cagan Inspired)**
+
+---
+
+## **1. VOOR PI PLANNING — Preparation**
+
+### **Customer Problem**
+
+* [ ] Feature beschrijft een **klantprobleem**, geen oplossing
+* [ ] Probleem is duidelijk en concreet geformuleerd
+* [ ] Probleem is onderbouwd met data / evidence
+
+### **Evidence**
+
+* [ ] Analytics geanalyseerd
+* [ ] Supporttickets geclusterd en beoordeeld
+* [ ] User feedback of interviewinzichten verwerkt
+* [ ] Grootste risico’s en aannames benoemd
+
+### **Feature Readiness**
+
+* [ ] Feature past binnen één PI (grootte OK)
+* [ ] Feature bevat: **Problem – Outcome – Evidence – Constraints**
+* [ ] Hypotheses zijn bekend (wat willen we leren?)
+* [ ] Afhankelijkheden minimaal en duidelijk
+
+### **Desired Outcomes**
+
+* [ ] Outcome-metrics gedefinieerd (X → Y)
+* [ ] Metrics beschrijven gedrag van gebruikers, niet output
+* [ ] Succescriteria zijn meetbaar en realistisch
+
+---
+
+## **2. TIJDENS PI PLANNING — Dag 1**
+
+### **Business & Product Context**
+
+* [ ] Klantproblemen duidelijk gepresenteerd
+* [ ] Prioriteiten van de business afgestemd
+* [ ] Geen oplossingen of UI/tech details gedeeld
+
+### **Breakout met het Team**
+
+* [ ] Team begrijpt het klantprobleem volledig
+* [ ] Team bedenkt zelf mogelijke oplossingsrichtingen
+* [ ] Geen detailplanning van sprints
+* [ ] Capaciteit besproken
+* [ ] Afhankelijkheden in kaart gebracht (maar niet leidend)
+* [ ] Nieuwe risico’s, vragen en aannames verzameld
+
+### **Draft PI Objectives**
+
+* [ ] Objectives zijn **outcome-based**
+* [ ] Geen lijst stories of features
+* [ ] Objectives zijn begrijpelijk voor stakeholders
+
+---
+
+## **3. TIJDENS PI PLANNING — Dag 2**
+
+### **Team Presentations**
+
+* [ ] Problem statement gedeeld
+* [ ] Waarom dit probleem prioriteit heeft is duidelijk
+* [ ] Desired outcomes gepresenteerd
+* [ ] Belangrijkste risico’s / aannames gedeeld
+* [ ] Afhankelijkheden afgestemd
+
+### **Alignment & Commitment**
+
+* [ ] Stakeholders akkoord met prioriteiten
+* [ ] Geen politieke “must-haves” toegevoegd
+* [ ] Waarde van elk objective helder
+
+### **Final PI Objectives**
+
+* [ ] Outcome-based
+* [ ] Geprioriteerd (committed & stretch)
+* [ ] Zonder solution- of output-taal
+* [ ] Duidelijk voor niet-technische stakeholders
+
+---
+
+## **4. NA PI PLANNING — Execution**
+
+### **Rolling-Wave Planning**
+
+* [ ] Wekelijkse refinement ingepland
+* [ ] Continuous discovery (10–20%) beschikbaar
+* [ ] Features worden kleiner gemaakt zodra nieuwe info komt
+* [ ] Objectives kunnen worden aangepast bij nieuwe inzichten
+
+### **Outcome Focus**
+
+* [ ] Team meet voortgang op outcomes
+* [ ] Experimenten toegestaan binnen de PI
+* [ ] Feedback wordt continu verwerkt
+
+### **Inspect & Adapt**
+
+* [ ] Wat hebben we geleerd?
+* [ ] Wat was de impact voor klanten?
+* [ ] Verkeerde aannames gedocumenteerd?
+* [ ] Verbeterpunten voor volgende PI
+
+---
+
+## **5. Anti-Pattern Check (Belangrijk!)**
+
+* [ ] ❌ Features bevatten oplossingen (dropdowns, modals, UI elementen)
+* [ ] ❌ PI Objectives zijn lijstjes werkitems
+* [ ] ❌ PI Planning wordt als “bevroren sprintplanning” gebruikt
+* [ ] ❌ Stakeholders bepalen de oplossing
+* [ ] ❌ Discovery ontbreekt binnen de PI
+* [ ] ❌ Afhankelijkheden bepalen de planning i.p.v. waarde
+* [ ] ❌ Teams krijgen taken i.p.v. problemen
+
+---
+
+# 🎯 **Korte samenvatting die je als titel of intro kunt gebruiken:**
+
+> Deze checklist helpt Product Owners om SAFe PI Planning leaner, impactvoller en meer “Marty Cagan inspired” te maken.
+> Focus op klantproblemen, outcomes, discovery en empowered teams — niet op upfront oplossingen of voorspellingsplanning.
+
+---
+
+
 
