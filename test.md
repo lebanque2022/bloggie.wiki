@@ -798,3 +798,144 @@ Ritmes | PI, Iteration, ART sync | Continuous discovery | ✔ Beide parallel mog
 👉 Met outcome-based PI Objectives</p>
 <p>En dan sluit SAFe prima aan op Marty Cagan’s “empowered teams”.</p>
 <hr>
+
+
+Hier is een **superpraktische, direct toepasbare PI Planning Checklist** voor Product Owners — volledig in lijn met SAFe én de principes van Marty Cagan (problem-first, outcome-driven, empowered teams).
+
+Je kunt deze checklist gebruiken **voor, tijdens en na PI Planning**.
+Hij is kort, concreet en ontworpen om bottlenecks te voorkomen.
+
+---
+
+# ✅ **PI PLANNING CHECKLIST (PO Edition — Lean & Cagan Inspired)**
+
+---
+
+# 🟦 **1. VOOR PI PLANNING (Preparation)**
+
+### ✔ **Customer Problems scherp?**
+
+* [ ] Elk feature begint met een ***klantprobleem***, niet een oplossing
+* [ ] Probleem is concreet, onderbouwd met data/evidence
+* [ ] Geen enkele feature bevat UI/technische oplossingen
+
+### ✔ **Evidence & Insights verzameld?**
+
+* [ ] Analytics en supportdata zijn geanalyseerd
+* [ ] User feedback of interviews verwerkt
+* [ ] Probleem is gevalideerd of op zijn minst aannemelijk gemaakt
+* [ ] Grootste risico’s zijn benoemd
+
+### ✔ **Feature goed voorbereid?**
+
+* [ ] Feature is klein genoeg om binnen een PI op te leveren
+* [ ] Feature bevat: Problem • Outcome • Evidence • Constraints
+* [ ] Hypotheses zijn benoemd (wat willen we leren?)
+* [ ] Afhankelijkheden zijn minimaal / helder
+
+### ✔ **Outcome-metrics gedefinieerd?**
+
+* [ ] Success criteria zijn gedragsveranderingen (outcomes)
+* [ ] Niet afhankelijk van output (“story X done”)
+* [ ] Metrics zijn meetbaar (X → Y)
+
+---
+
+# 🟦 **2. TIJDENS PI PLANNING (Alignment Event)**
+
+### ✔ **Dag 1 — Business & Product Context**
+
+* [ ] Helder uitgelegd *waarom* deze PI belangrijk is
+* [ ] Klantproblemen staan centraal, niet oplossingen
+* [ ] De topprioriteit-problemen zijn gecommuniceerd
+
+### ✔ **Breakout met het team**
+
+* [ ] Team begrijpt het klantprobleem
+* [ ] Team bepaalt mogelijke oplossingsrichtingen (zelf!)
+* [ ] Geen detailoplossingen geforceerd
+* [ ] Nieuwe risico’s, vragen en aannames verzameld
+* [ ] High-level capaciteit bepaald
+* [ ] Afhankelijkheden besproken, maar NIET leidend gemaakt
+* [ ] Team bepaalt zelf hoeveel zij op zich nemen
+
+### ✔ **Draft PI Objectives (Outcome-based!)**
+
+* [ ] Objectives zijn geformuleerd als resultaten, niet features
+* [ ] Geen technische taal
+* [ ] Geen expliciete oplossingstaal
+* [ ] Een business owner kan de waarde begrijpen binnen 5 seconden
+
+---
+
+# 🟦 **3. DAG 2 — Final Alignment & Commitment**
+
+### ✔ **Teams presenteren hun inzichten**
+
+* [ ] Problem statement
+* [ ] Waarom dit belangrijk is
+* [ ] Verwachte outcomes
+* [ ] Grootste risico’s / aannames
+* [ ] Eventuele afhankelijkheden
+
+### ✔ **Business & Product review**
+
+* [ ] Objectives matchen business priorities
+* [ ] Legacy commitments of politieke push worden voorkomen
+* [ ] Verticaal (business) en horizontaal (teams) alignment bereikt
+
+### ✔ **PI Objectives definitief**
+
+* [ ] Geprioriteerd (stretch + committed)
+* [ ] Outcome-based
+* [ ] Begrijpelijk voor iedereen
+* [ ] Geen lijst features
+* [ ] Geen story-niveau detail
+
+---
+
+# 🟦 **4. NA PI PLANNING (Execution & Discovery)**
+
+### ✔ **Rolling-wave planning start**
+
+* [ ] Refinement elke week
+* [ ] Continuous discovery ingeregeld
+* [ ] Nieuwe inzichten kunnen objectives aanpassen (SAFE: allowed!)
+* [ ] Story slicing gebeurt samen, niet door de PO alleen
+
+### ✔ **Hyperfocus op Outcomes**
+
+* [ ] Team meet de progressie op outcomes
+* [ ] Output = middel, niet doel
+* [ ] Experiments & prototypes toegestaan tijdens de PI
+* [ ] Leren wordt actief verzameld en gedeeld
+
+### ✔ **Inspect & Adapt voorbereiden**
+
+* [ ] Wat hebben we geleerd?
+* [ ] Welke features waren verkeerde aannames?
+* [ ] Wat is de true customer impact geweest?
+
+---
+
+# ⭐ **BONUS — Anti-Pattern Checklist (voorkom deze!)**
+
+* [ ] ❌ Features gevuld met oplossing (dropdown, modaal, API X)
+* [ ] ❌ PI Objectives = lijstje stories
+* [ ] ❌ Plannen alsof dit 12 weken bevroren staat
+* [ ] ❌ Stakeholders bepalen *hoe* teams het moeten bouwen
+* [ ] ❌ Geen discovery binnen de PI
+* [ ] ❌ Afhankelijkheden bepalen de planning i.p.v. waarde
+* [ ] ❌ Teams krijgen taken, geen problemen
+
+---
+
+# 🎁 Wil je deze checklist als:
+
+* **printbare PDF**
+* **A4 poster**
+* **Confluence template**
+* **JIRA checklist format**
+* **PowerPoint slide / slide deck**
+
+Laat maar weten — ik maak ‘m meteen voor je klaar.
