@@ -1,3 +1,141 @@
+
+---
+
+# 🎯 Waarom je geen oplossingen in je user story wilt stoppen
+
+In *Inspired* benadrukt Marty Cagan dat product teams **empowered teams** moeten zijn: teams die zélf de beste oplossingen bedenken voor echte klantproblemen. Jouw taak als PO is dus om **het probleem en de context** scherp te maken, niet om de oplossing te dicteren.
+
+---
+
+# 🌱 De juiste focus van een goede user story
+
+Een user story beschrijft:
+
+1. **Voor wie** (persona / type gebruiker)
+2. **Welk probleem / behoefte**
+3. **Waarom dat belangrijk is (value)**
+
+👉 Niet **hoe** je het moet oplossen.
+
+---
+
+# 🧩 Template in de geest van Marty Cagan
+
+Gebruik bijvoorbeeld:
+
+### **As a <type user>
+
+I need <problem / need>
+So that <value / outcome>.**
+
+En voeg er altijd aan toe:
+
+### **Problem Statement**
+
+Wat precies het probleem is — probleem, niet oplossing.
+
+### **Context**
+
+Waarom dit probleem nu relevant is; data, signalen, observaties.
+
+### **Constraints**
+
+Alleen de beperkingen die *echt* nodig zijn (bijv. compliance, performance).
+Niet: “gebruik een dropdown”.
+
+### **Success Metrics (Outcome, niet output)**
+
+Hoe weten we dat het werkt?
+
+---
+
+# 🆚 Voorbeeld: Slechte vs. goede user story
+
+### ❌ Slechte user story (solution-driven)
+
+> Als klant wil ik een dropdown met alle leveringsopties zodat ik een keuze kan maken.
+
+— Probleem: *je dicteert de oplossing (“dropdown”).*
+
+---
+
+### ✔️ Goede user story (problem-driven)
+
+**User Story**
+
+> Als klant wil ik kunnen begrijpen welke leveringsopties beschikbaar zijn,
+> zodat ik de voor mij beste keuze kan maken zonder verwarring of fouten.
+
+**Problem Statement**
+
+> Klanten verlaten de checkout omdat ze de opties niet begrijpen en twijfelen wat het verschil is.
+
+**Context / Evidence**
+
+* 18% van de supporttickets gaan over levertijden
+* Checkout drop-off gestegen naar 12%
+* Feedback: “Ik snap niet wat de verschillen zijn tussen opties A en B”
+
+**Constraints**
+
+* Moet voldoen aan carrierspecificaties
+* Moet duidelijk zijn op mobiel
+
+**Success Metrics (Outcome!)**
+
+* -20% reductie in checkout drop-off
+* +10% toename in gebruik van snelle opties
+* Minder supporttickets
+
+👉 Nu kan de developer/UX designer zélf bedenken: dropdown? cards? vergelijkingstabellen? iconen? iets anders?
+
+---
+
+# 🛠️ Praktische checklist om jezelf te controleren
+
+Vraag jezelf bij elke user story:
+
+### **1. Beschrijf ik een oplossing?**
+
+→ ja? Herformuleer naar een probleem.
+
+### **2. Is de true customer problem duidelijk beschreven?**
+
+→ niet vaag; concreet, onderbouwd.
+
+### **3. Kan de developer kiezen tussen meerdere oplossingen?**
+
+→ zo niet: je zit nog op oplossingsniveau.
+
+### **4. Heb ik de beoogde outcome benoemd (niet output)?**
+
+→ output = “3 nieuwe schermen”
+→ outcome = “minder fouten / sneller proces / hogere conversie”
+
+---
+
+# 🧭 Hoe je dit in je team kunt introduceren (tip uit *Inspired*)
+
+Marty Cagan stelt voor om:
+
+💡 **Probleem-discussies** te voeren i.p.v. oplossing-discussies
+– Presenteren van het probleem → team bedenkt meerdere oplossingen → PO kiest samen met design/tech de beste.
+
+💡 **Discovery** als vast onderdeel te maken
+– Hypotheses bepalen
+– Prototypes testen
+– Kleine experimenten draaien
+
+💡 **Decision log** bij te houden
+– Waarom is deze oplossing gekozen?
+– Welke alternatieven overwogen?
+
+---
+
+
+
+
+
 <html><head></head><body><p>Perfect — hier zijn <strong>punt 2, 3 en 4</strong> volledig uitgewerkt, concreet en toepasbaar. Je kunt dit letterlijk gebruiken als checklist of intern format.</p>
 <hr>
 <h1><strong>2️⃣ Is het echte klantprobleem duidelijk beschreven?</strong></h1>
@@ -139,4 +277,6 @@ Slecht (output) | Goed (outcome)
 – 80% van gebruikers maakt een bewuste keuze tussen opties</p>
 </blockquote>
 <hr>
-<h1>Wil je dat ik voor deze drie punten ook een <strong>kant-en-klare user story template</strong> maak die jij en je team direct kunnen gebruiken?</h1></body></html>
+
+
+
