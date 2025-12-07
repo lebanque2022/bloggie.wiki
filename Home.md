@@ -1,1 +1,1 @@
-https://info.deeplearning.ai/openai-reorgs-for-profit-minimax-m2-leads-open-coding-universal-music-group-embraces-ai-llms-go-private-1?ecid=ACsprvuBtnKWE4N409VzlgRpbeg2TZqy9Oz1NA5MROIEPN6S2qBOX0qJfKiHTsQ9r1xutdMIh-A1&utm_campaign=The%20Batch&utm_source=hs_email&utm_medium=email&utm_content=388569887&_hsenc=p2ANqtz--rd76BgjI9HmWZxtkd58Y5yMb6MhS0ICgFv1MFq0YjeGBVXMTsqkYUmOEGxqCqbBoj_Q6jdtHGexRLKk-rlpIuG0nviA
+test
